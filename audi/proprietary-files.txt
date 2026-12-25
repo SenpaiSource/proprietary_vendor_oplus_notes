@@ -1,0 +1,3 @@
+# Stock Oplus Notes + AIWriter (audi)
+my_stock/del-app/OppoNote2/OppoNote2.apk:system_ext/app/OppoNote2/OppoNote2.apk
+my_stock/app/AIWriter/AIWriter.apk:system_ext/priv-app/AIWriter/AIWriter.apk
