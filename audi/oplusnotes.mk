@@ -7,7 +7,7 @@ PRODUCT_COPY_FILES += \
 
 # Region & AI properties (compatible with vendor/oplus/camera)
 PRODUCT_PRODUCT_PROPERTIES += \
-    ro.oplus.pipeline.region=US
+    ro.oplus.pipeline.region=CN
 
 # Inherit audi prebuilt APKs
 $(call inherit-product, vendor/oplus/notes/audi/blobs/blobs-vendor.mk)
